@@ -1,0 +1,22 @@
+name,description,price,image_url,featured,details,stock_quantity,category
+Plain Ecru Tulle,Elegant plain ecru tulle.,150.0,/types/1.jpg,True,High quality.,100,1
+French Lace Tulle,Classic french lace design.,175.0,/types/2.jpg,True,Intricate.,50,1
+Natural Linen Tulle,Organic texture.,200.0,/types/3.jpg,False,Linen blend.,30,1
+White Roller Blind,Standard white roller.,220.0,/types/4.jpg,True,Privacy.,45,2
+Pink Roller Blind,Soft pink for kids.,240.0,/types/5.jpg,False,Pastel.,20,2
+Black Roller Blind,Total darkness roller.,260.0,/types/6.jpg,True,Blackout.,15,2
+Black Blackout,Ultimate light blocking.,490.0,/types/7.jpg,True,Thick.,60,3
+Grey Blackout,Modern grey tones.,490.0,/types/8.jpg,False,Sound reducing.,40,3
+Beige Blackout,Warm beige blackout.,450.0,/types/9.jpg,True,Thermal.,25,3
+Grey Zebra Blind,Striped light control.,350.0,/types/10.jpg,True,Dual layer.,35,4
+Brown Zebra Blind,Warm earth tones.,375.0,/types/11.jpg,False,Wood-look.,10,4
+White Zebra Blind,Clean white look.,320.0,/types/12.jpg,True,Classic.,50,4
+Grey Drapery,Heavy luxury drapes.,400.0,/types/13.jpg,True,Velvet.,12,5
+Cream Drapery,Soft cream drapes.,425.0,/types/14.jpg,False,Brightens.,8,5
+Blue Drapery,Royal blue velvet.,550.0,/types/15.jpg,True,Premium.,5,5
+Plain Vertical,Office standard.,1000.0,/types/16.jpg,False,Rotating.,100,6
+White Vertical,Home vertical blind.,1100.0,/types/17.jpg,True,Washable.,40,6
+PVC Vertical,Durable PVC strips.,900.0,/types/18.jpg,False,Easy clean.,30,6
+Orange Plisse,Vibrant folding.,800.0,/types/19.jpg,False,Glass frame.,22,7
+Blue Plisse,Cool blue plisse.,850.0,/types/20.jpg,True,Honeycomb.,18,7
+Grey Plisse,Modern anthracite.,820.0,/types/21.jpg,True,Slim fit.,14,7
